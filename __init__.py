@@ -1,10 +1,10 @@
 bl_info = {
     "name": "Topology Analyzer",
     "author": "Kristina Goncharova",
-    "version": (2, 1, 1),
+    "version": (2, 3, 1),
     "blender": (4, 3, 2),
     "location": "View3D > Sidebar > Topology",
-    "description": "Topology analysis tool for game-ready 3D assets",
+    "description": "Topology analysis tool for 3D assets",
     "category": "Mesh",
 }
 
@@ -30,23 +30,23 @@ def register_properties():
     )
 
     bpy.types.Scene.ta_check_ngons = BoolProperty(
-        name="Check N-gons",
+        name="N-gons",
         default=True
     )
     bpy.types.Scene.ta_check_inverted_normals = BoolProperty(
-        name="Check Inverted Normals",
+        name="Inverted Normals",
         default=True
     )
     bpy.types.Scene.ta_check_duplicate_vertices = BoolProperty(
-        name="Check Duplicate Vertices",
+        name="Duplicate Vertices",
         default=True
     )
     bpy.types.Scene.ta_check_non_manifold = BoolProperty(
-        name="Check Non-Manifold",
+        name="Non-Manifold",
         default=True
     )
     bpy.types.Scene.ta_check_self_intersections = BoolProperty(
-        name="Check Self Intersections",
+        name="Self Intersections",
         default=True
     )
     bpy.types.Scene.ta_duplicate_threshold = FloatProperty(

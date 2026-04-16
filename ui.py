@@ -33,19 +33,19 @@ class VIEW3D_PT_topology_analyzer(bpy.types.Panel):
 
         box_results = layout.box()
         box_results.label(
-            text=f"N-gons: {scene.ta_ngons if scene.ta_ngons != -1 else 'Not selected'}"
+            text=f"N-gons: {scene.ta_ngons if scene.ta_ngons != -1 else '-'}"
         )
         box_results.label(
-            text=f"Inverted Normals: {scene.ta_inverted_normals if scene.ta_inverted_normals != -1 else 'Not selected'}"
+            text=f"Inverted Normals: {scene.ta_inverted_normals if scene.ta_inverted_normals != -1 else '-'}"
         )
         box_results.label(
-            text=f"Duplicate Vertices: {scene.ta_duplicate_vertices if scene.ta_duplicate_vertices != -1 else 'Not selected'}"
+            text=f"Duplicate Vertices: {scene.ta_duplicate_vertices if scene.ta_duplicate_vertices != -1 else '-'}"
         )
         box_results.label(
-            text=f"Non-Manifold Elements: {scene.ta_non_manifold if scene.ta_non_manifold != -1 else 'Not selected'}"
+            text=f"Non-Manifold Elements: {scene.ta_non_manifold if scene.ta_non_manifold != -1 else '-'}"
         )
         box_results.label(
-            text=f"Self Intersections: {scene.ta_self_intersections if scene.ta_self_intersections != -1 else 'Not selected'}"
+            text=f"Self Intersections: {scene.ta_self_intersections if scene.ta_self_intersections != -1 else '-'}"
         )
 
         layout.separator()
